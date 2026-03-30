@@ -1,0 +1,6 @@
+.env
+runs/
+hard-hat-universe-1/
+yolov8n.pt
+yolo26n.pt
+__pycache__
